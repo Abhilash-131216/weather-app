@@ -4,16 +4,22 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Weather App</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 </head>
 <body>
+  <header class="topbar">
+    <form id="search-form">
+      <input id="city-input" type="text" placeholder="Search for location">
+      <button id="search-button" type="submit">Search</button>
+    </form>
+  </header>
+
   <main>
-    <h1>Weather App</h1>
-    <input id="city-input" type="text" placeholder="Enter a city">
-    <button id="search-button">Check weather</button>
-    <section id="result" aria-live="polite">
-      <p>Enter a city to check its weather.</p>
-    </section>
+    <section id="result" aria-live="polite"></section>
+    <h2 class="section-title">Map</h2>
+    <div id="map"></div>
   </main>
 
   <script src="app.js"></script>
