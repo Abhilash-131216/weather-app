@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Weather App
 
 A simple weather app built with HTML, CSS and JavaScript.
@@ -13,3 +14,6 @@ A simple weather app built with HTML, CSS and JavaScript.
 
 ## Run it
 Open `index.html` in your browser, or use the Live Server extension in VS Code.
+=======
+# weather-app
+>>>>>>> 65155cd2cc3cb04925e9322ca8aca7bc8a075675
